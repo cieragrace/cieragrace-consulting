@@ -25,7 +25,7 @@ const projects = [
     title: 'Roofing Ops Demo',
     category: 'Operations Platform',
     description:
-      'A clean-room demo of the operations portal I built for a roofing company: company dashboard, working repair and replacement bid calculators, AP and payroll with mark-as-paid, contractor invoices and compliance documents, permits and licensing, and drill-down reports. Real SQL runs in the browser on fictional data.',
+      'A clean-room demo of the operations portal I built for a roofing company: company dashboard, working repair and replacement bid calculators, Smart Order material ordering from roof measurements, production summary, inventory and material costs, AP and payroll with mark-as-paid, contractor invoices and compliance documents, permits and licensing, and drill-down reports. Real SQL runs in the browser on fictional data.',
     stack: ['Next.js', 'TypeScript', 'Tailwind', 'SQLite (sql.js)'],
     liveUrl: 'https://cgc-roofing-ops-demo.vercel.app',
     repoUrl: 'https://github.com/cieragrace/roofing-ops-demo',
